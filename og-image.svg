@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="GestuHome Innovations Open Graph image">
+  <defs>
+    <linearGradient id="ogGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b4a6f"/>
+      <stop offset="100%" stop-color="#19b394"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#ogGradient)"/>
+  
+  <!-- Decorative elements -->
+  <circle cx="1000" cy="150" r="120" fill="#ffffff" opacity=".08"/>
+  <circle cx="200" cy="500" r="100" fill="#ffffff" opacity=".06"/>
+  
+  <!-- Main content area -->
+  <g transform="translate(600, 315)">
+    <!-- Logo/House icon (large) -->
+    <g transform="translate(-200, -100)">
+      <!-- House -->
+      <path d="M-80,-120 L0,-200 L80,-120 Z" fill="#ffffff" opacity=".95"/>
+      <rect x="-80" y="-120" width="160" height="160" fill="#ffffff" opacity=".95" rx="8"/>
+      <rect x="-30" y="-40" width="60" height="80" fill="url(#ogGradient)" rx="4"/>
+      
+      <!-- Gesture hand -->
+      <g transform="translate(120, -80)">
+        <ellipse cx="0" cy="40" rx="50" ry="60" fill="#ffffff" opacity=".95"/>
+        <ellipse cx="-35" cy="-10" rx="15" ry="35" fill="#ffffff" opacity=".95" transform="rotate(-15)"/>
+        <ellipse cx="-15" cy="-20" rx="15" ry="40" fill="#ffffff" opacity=".95" transform="rotate(-8)"/>
+        <ellipse cx="5" cy="-25" rx="15" ry="45" fill="#ffffff" opacity=".95"/>
+        <ellipse cx="30" cy="-20" rx="15" ry="40" fill="#ffffff" opacity=".95" transform="rotate(8)"/>
+      </g>
+    </g>
+    
+    <!-- Brand name -->
+    <text x="0" y="100" font-family="Inter, Arial, sans-serif" font-size="72" fill="#ffffff" text-anchor="middle" font-weight="700" letter-spacing="-2">
+      GestuHome
+    </text>
+    <text x="0" y="150" font-family="Inter, Arial, sans-serif" font-size="48" fill="#ffffff" text-anchor="middle" font-weight="500" opacity=".9">
+      Innovations
+    </text>
+    
+    <!-- Tagline -->
+    <text x="0" y="220" font-family="Inter, Arial, sans-serif" font-size="32" fill="#ffffff" text-anchor="middle" font-weight="400" opacity=".85">
+      Gesture, Face & Voice-Powered Smart Home Control
+    </text>
+    <text x="0" y="260" font-family="Inter, Arial, sans-serif" font-size="28" fill="#ffffff" text-anchor="middle" font-weight="400" opacity=".8">
+      For Accessibility, Independence & Safety
+    </text>
+    
+    <!-- Feature indicators -->
+    <g transform="translate(0, 320)">
+      <circle cx="-150" cy="0" r="8" fill="#ffffff" opacity=".7"/>
+      <text x="-130" y="6" font-family="Inter, Arial, sans-serif" font-size="20" fill="#ffffff" opacity=".85">
+        Gesture Control
+      </text>
+      
+      <circle cx="50" cy="0" r="8" fill="#ffffff" opacity=".7"/>
+      <text x="70" y="6" font-family="Inter, Arial, sans-serif" font-size="20" fill="#ffffff" opacity=".85">
+        Facial Recognition
+      </text>
+      
+      <circle cx="270" cy="0" r="8" fill="#ffffff" opacity=".7"/>
+      <text x="290" y="6" font-family="Inter, Arial, sans-serif" font-size="20" fill="#ffffff" opacity=".85">
+        Voice Support
+      </text>
+    </g>
+  </g>
+  
+  <!-- Bottom corner brand mark -->
+  <g transform="translate(1100, 530)">
+    <circle cx="0" cy="0" r="40" fill="#ffffff" opacity=".15"/>
+    <text x="0" y="8" font-family="Inter, Arial, sans-serif" font-size="32" fill="#ffffff" text-anchor="middle" font-weight="600" opacity=".8">
+      GH
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Features — GestuHome Innovations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <link rel="icon" href="./assets/img/favicon.svg" />
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" role="banner">
+        <div class="container header-inner">
+            <a class="brand" href="./index.html" aria-label="GestuHome Innovations home">
+                <img src="./assets/img/logo.svg" alt="GestuHome logo" class="logo" />
+                <span class="brand-text">GestuHome Innovations</span>
+            </a>
+            <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+            <nav id="site-nav" class="site-nav" role="navigation" aria-label="Main">
+                <ul class="nav-list">
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./features.html" aria-current="page">Features</a></li>
+                    <li><a href="./collaboration.html">Collaboration</a></li>
+                    <li><a href="./reviews.html">Reviews</a></li>
+                    <li><a href="./demos.html">Demos</a></li>
+                    <li><a href="./investors.html">Investors</a></li>
+                    <li><a class="btn btn-primary btn-small" href="./contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="section" aria-labelledby="features-title">
+            <div class="container">
+                <h1 id="features-title" class="display">Product & Features</h1>
+                <p class="lead">Multi-modal control, personalized AI, and inclusive design for smarter, safer living.</p>
+
+                <div class="grid three">
+                    <article class="card">
+                        <h2>Gesture Mapping</h2>
+                        <p>Assign simple gestures to actions or scenes. Sensitivity and recognition are tunable per user.</p>
+                    </article>
+                    <article class="card">
+                        <h2>Adaptive Profiles</h2>
+                        <p>Facial recognition personalizes settings (lights, temperature, interfaces) on detection.</p>
+                    </article>
+                    <article class="card">
+                        <h2>Voice as Backup</h2>
+                        <p>Integrates with voice assistants while ensuring non-voice alternatives always exist.</p>
+                    </article>
+                    <article class="card">
+                        <h2>Safety & Alerts</h2>
+                        <p>Door status, stove timers, fall-risk patterns, and optional caregiver notifications.</p>
+                    </article>
+                    <article class="card">
+                        <h2>Interoperability</h2>
+                        <p>Targets mainstream smart-home ecosystems and open standards for device compatibility.</p>
+                    </article>
+                    <article class="card">
+                        <h2>Privacy First</h2>
+                        <p>On-device processing where possible, with transparent data controls and audit.</p>
+                    </article>
+                </div>
+
+                <div class="section">
+                    <div class="header-cta">
+                        <h2>See It in Action</h2>
+                        <a class="btn btn-ghost" href="./collaboration.html">Join Beta</a>
+                    </div>
+                    <div class="grid two">
+                        <article class="media-card">
+                            <img src="./assets/img/demo-gestures.svg" alt="Demo of hand wave controlling lights" />
+                            <div class="card-body">
+                                <h3>Lights & Scenes</h3>
+                                <p>Wave to toggle, pinch to dim, or draw a shape to trigger a scene.</p>
+                            </div>
+                        </article>
+                        <article class="media-card">
+                            <img src="./assets/img/demo-profiles.svg" alt="Profile-based personalization dashboard" />
+                            <div class="card-body">
+                                <h3>Personalized Profiles</h3>
+                                <p>Recognizes household members to adapt controls and preferences automatically.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <img src="./assets/img/logo-mark.svg" alt="GestuHome mark" class="logo mark" />
+                <p class="small">© <span id="year"></span> GestuHome Innovations. All rights reserved.</p>
+            </div>
+            <nav aria-label="Footer">
+                <ul class="footer-links">
+                    <li><a href="./features.html" aria-current="page">Features</a></li>
+                    <li><a href="./collaboration.html">Collaboration</a></li>
+                    <li><a href="./investors.html">Investors</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                    <li><a href="./reviews.html">Reviews</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="./assets/js/main.js" defer></script>
+    <script src="./assets/js/chatbot.js" defer></script>
+</body>
+</html>
+
+

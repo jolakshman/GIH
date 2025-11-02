@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="User avatar">
+  <defs>
+    <linearGradient id="avatar3Gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b4a6f"/>
+      <stop offset="100%" stop-color="#19b394"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="48" cy="48" r="46" fill="url(#avatar3Gradient)"/>
+  
+  <!-- Professional avatar design -->
+  <!-- Head -->
+  <circle cx="48" cy="36" r="18" fill="#ffffff" opacity="0.95"/>
+  
+  <!-- Hair (ponytail style) -->
+  <ellipse cx="48" cy="28" rx="20" ry="16" fill="#4a5568"/>
+  <path d="M 60 28 Q 62 38, 64 48" stroke="#2d3748" stroke-width="6" stroke-linecap="round" fill="none"/>
+  
+  <!-- Body/shirt -->
+  <rect x="36" y="54" width="24" height="30" rx="12" fill="#ffffff" opacity="0.95"/>
+  
+  <!-- Accessibility/smart home indicator -->
+  <path d="M 44 62 L 48 58 L 52 62 M 44 68 L 48 64 L 52 68" stroke="url(#avatar3Gradient)" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.6"/>
+  <circle cx="48" cy="72" r="2" fill="url(#avatar3Gradient)"/>
+</svg>

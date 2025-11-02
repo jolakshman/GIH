@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="Demo of hand wave controlling lights">
+  <defs>
+    <linearGradient id="demoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b4a6f"/>
+      <stop offset="100%" stop-color="#19b394"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="450" fill="#f0f7fa"/>
+  
+  <!-- Left side: Hand gesture demo -->
+  <g transform="translate(120, 120)">
+    <!-- Hand gesture in motion -->
+    <g>
+      <!-- Palm -->
+      <ellipse cx="0" cy="80" rx="70" ry="85" fill="url(#demoGradient)" opacity=".15"/>
+      
+      <!-- Fingers (waving gesture) -->
+      <g opacity=".85">
+        <!-- Pinky -->
+        <ellipse cx="-55" cy="10" rx="18" ry="42" fill="url(#demoGradient)" transform="rotate(-25)">
+          <animateTransform attributeName="transform" type="rotate" values="-25;-15;-25" dur="1.5s" repeatCount="indefinite"/>
+        </ellipse>
+        <!-- Ring finger -->
+        <ellipse cx="-30" cy="5" rx="18" ry="48" fill="url(#demoGradient)" transform="rotate(-12)">
+          <animateTransform attributeName="transform" type="rotate" values="-12;-5;-12" dur="1.5s" repeatCount="indefinite"/>
+        </ellipse>
+        <!-- Middle finger -->
+        <ellipse cx="0" cy="0" rx="18" ry="55" fill="url(#demoGradient)">
+          <animateTransform attributeName="transform" type="rotate" values="0;8;0" dur="1.5s" repeatCount="indefinite"/>
+        </ellipse>
+        <!-- Index finger -->
+        <ellipse cx="28" cy="5" rx="18" ry="48" fill="url(#demoGradient)" transform="rotate(12)">
+          <animateTransform attributeName="transform" type="rotate" values="12;20;12" dur="1.5s" repeatCount="indefinite"/>
+        </ellipse>
+        <!-- Thumb -->
+        <ellipse cx="-70" cy="50" rx="18" ry="35" fill="url(#demoGradient)" transform="rotate(-50)"/>
+      </g>
+      
+      <!-- Motion waves from hand -->
+      <path d="M 120 -20 Q 150 -15, 180 -10" stroke="url(#demoGradient)" stroke-width="5" fill="none" opacity=".4" stroke-linecap="round">
+        <animate attributeName="opacity" values="0.4;0.7;0.4" dur="1.5s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 115 10 Q 145 15, 175 20" stroke="url(#demoGradient)" stroke-width="5" fill="none" opacity=".3" stroke-linecap="round">
+        <animate attributeName="opacity" values="0.3;0.6;0.3" dur="1.5s" repeatCount="indefinite"/>
+      </path>
+      <path d="M 120 40 Q 150 45, 180 50" stroke="url(#demoGradient)" stroke-width="5" fill="none" opacity=".4" stroke-linecap="round">
+        <animate attributeName="opacity" values="0.4;0.7;0.4" dur="1.5s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+  
+  <!-- Right side: Light control response -->
+  <g transform="translate(420, 80)">
+    <!-- Room visualization -->
+    <rect x="0" y="0" width="300" height="290" rx="20" fill="#ffffff" stroke="url(#demoGradient)" stroke-width="2"/>
+    
+    <!-- Ceiling -->
+    <rect x="20" y="20" width="260" height="30" rx="15" fill="#f8fafc"/>
+    
+    <!-- Light fixtures -->
+    <circle cx="75" cy="50" r="25" fill="#fff7ed" opacity=".8">
+      <animate attributeName="opacity" values="0.8;1;0.8" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="75" cy="50" r="18" fill="#fbbf24" opacity=".7">
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    
+    <circle cx="150" cy="50" r="25" fill="#fff7ed" opacity=".8">
+      <animate attributeName="opacity" values="0.8;1;0.8" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="150" cy="50" r="18" fill="#fbbf24" opacity=".7">
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    
+    <circle cx="225" cy="50" r="25" fill="#fff7ed" opacity=".8">
+      <animate attributeName="opacity" values="0.8;1;0.8" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="225" cy="50" r="18" fill="#fbbf24" opacity=".7">
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Status display -->
+    <rect x="20" y="220" width="260" height="50" rx="10" fill="url(#demoGradient)" opacity=".1"/>
+    <text x="150" y="245" font-family="Inter, Arial, sans-serif" font-size="16" fill="url(#demoGradient)" text-anchor="middle" font-weight="600">
+      Gesture Detected: Wave
+    </text>
+    <text x="150" y="265" font-family="Inter, Arial, sans-serif" font-size="14" fill="#64748b" text-anchor="middle">
+      Lights activated via gesture control
+    </text>
+    
+    <!-- Connection line (gesture to lights) -->
+    <path d="M -80 140 Q 0 100, 80 50" stroke="url(#demoGradient)" stroke-width="3" fill="none" opacity=".3" stroke-dasharray="8 8">
+      <animate attributeName="opacity" values="0.3;0.6;0.3" dur="1.5s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  
+  <!-- Demo label -->
+  <text x="400" y="30" font-family="Inter, Arial, sans-serif" font-size="24" fill="url(#demoGradient)" text-anchor="middle" font-weight="700">
+    Gesture Control Demo
+  </text>
+</svg>

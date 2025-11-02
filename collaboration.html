@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Collaboration & Feedback — GestuHome Innovations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <link rel="icon" href="./assets/img/favicon.svg" />
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" role="banner">
+        <div class="container header-inner">
+            <a class="brand" href="./index.html" aria-label="GestuHome Innovations home">
+                <img src="./assets/img/logo.svg" alt="GestuHome logo" class="logo" />
+                <span class="brand-text">GestuHome Innovations</span>
+            </a>
+            <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+            <nav id="site-nav" class="site-nav" role="navigation" aria-label="Main">
+                <ul class="nav-list">
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./features.html">Features</a></li>
+                    <li><a href="./collaboration.html" aria-current="page">Collaboration</a></li>
+                    <li><a href="./reviews.html">Reviews</a></li>
+                    <li><a href="./demos.html">Demos</a></li>
+                    <li><a href="./investors.html">Investors</a></li>
+                    <li><a class="btn btn-primary btn-small" href="./contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="section" aria-labelledby="collab-title">
+            <div class="container">
+                <h1 id="collab-title" class="display">Feedback & Collaboration</h1>
+                <p class="lead">Join our community—test features, share feedback, and help shape inclusive tech.</p>
+
+                <div class="grid two">
+                    <div>
+                        <h2>Why Join?</h2>
+                        <ul>
+                            <li>Co-design features with our team and accessibility experts.</li>
+                            <li>Early access to prototypes and updates.</li>
+                            <li>Direct impact on independence and safety outcomes.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h2>Sign Up</h2>
+                        <form novalidate aria-describedby="collab-hint">
+                            <p id="collab-hint" class="hint">All fields marked with * are required.</p>
+                            <div>
+                                <label for="name">Full Name *</label>
+                                <input id="name" name="name" type="text" required autocomplete="name" />
+                            </div>
+                            <div>
+                                <label for="email">Email *</label>
+                                <input id="email" name="email" type="email" required autocomplete="email" />
+                            </div>
+                            <div>
+                                <label for="role">I am a *</label>
+                                <select id="role" name="role" required>
+                                    <option value="">Select one</option>
+                                    <option>User</option>
+                                    <option>Caregiver</option>
+                                    <option>Clinician/Therapist</option>
+                                    <option>Engineer/Researcher</option>
+                                    <option>Nonprofit/Partner</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="message">Tell us your needs or ideas *</label>
+                                <textarea id="message" name="message" required></textarea>
+                            </div>
+                            <button class="btn btn-primary" type="submit">Join as Collaborator</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <img src="./assets/img/logo-mark.svg" alt="GestuHome mark" class="logo mark" />
+                <p class="small">© <span id="year"></span> GestuHome Innovations. All rights reserved.</p>
+            </div>
+            <nav aria-label="Footer">
+                <ul class="footer-links">
+                    <li><a href="./features.html">Features</a></li>
+                    <li><a href="./collaboration.html" aria-current="page">Collaboration</a></li>
+                    <li><a href="./investors.html">Investors</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                    <li><a href="./reviews.html">Reviews</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="./assets/js/main.js" defer></script>
+    <script src="./assets/js/chatbot.js" defer></script>
+</body>
+</html>
+
+

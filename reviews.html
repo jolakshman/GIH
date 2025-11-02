@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reviews — GestuHome Innovations</title>
+  <meta name="description" content="Read what users say about GestuHome and share your review.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="header">
+    <div class="container navbar" role="navigation" aria-label="Primary">
+      <a class="brand" href="/" aria-label="GestuHome Innovations home">
+        <span class="brand-logo" aria-hidden="true"></span>
+        <span class="brand-name">GestuHome Innovations</span>
+      </a>
+      <button class="mobile-toggle nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+      <nav id="site-nav" class="nav">
+        <a href="/features.html">Features</a>
+        <a href="/collaboration.html">Join & Feedback</a>
+        <a href="/investors.html">Investors</a>
+        <a href="/contact.html">Contact</a>
+        <a href="/demos.html">Demos</a>
+        <a aria-current="page" class="cta" href="/reviews.html">Reviews</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container">
+      <h1>User Reviews</h1>
+      <p class="lead">Real stories from people using gesture, face, and voice-powered home controls.</p>
+
+      <div class="grid cols-3" style="margin-top:14px;">
+        <article class="card" aria-label="Review by Amina R.">
+          <img src="assets/img/avatar-1.svg" alt="Avatar for Amina R." width="72" height="72" style="border-radius:50%;">
+          <div class="feature-title">Amina R.</div>
+          <p class="muted">“Turning on lights with a simple wave is a game changer for my arthritis. Setup was easy and felt safe.”</p>
+        </article>
+        <article class="card" aria-label="Review by David K.">
+          <img src="assets/img/avatar-2.svg" alt="Avatar for David K." width="72" height="72" style="border-radius:50%;">
+          <div class="feature-title">David K.</div>
+          <p class="muted">“The facial recognition scenes make evenings effortless. I appreciate the privacy controls.”</p>
+        </article>
+        <article class="card" aria-label="Review by Priya S.">
+          <img src="assets/img/avatar-3.svg" alt="Avatar for Priya S." width="72" height="72" style="border-radius:50%;">
+          <div class="feature-title">Priya S.</div>
+          <p class="muted">“My dad can control the TV and lights hands-free. It’s increased his confidence around the house.”</p>
+        </article>
+      </div>
+
+      <section class="section" aria-labelledby="share-review">
+        <h2 id="share-review">Share your review</h2>
+        <form class="form" novalidate data-enhanced aria-describedby="review-help">
+          <label for="r-name">Full name</label>
+          <input id="r-name" name="name" class="input" type="text" required autocomplete="name">
+
+          <label for="r-email">Email</label>
+          <input id="r-email" name="email" class="input" type="email" required autocomplete="email">
+
+          <label for="r-rating">Rating</label>
+          <select id="r-rating" name="rating" class="select" required>
+            <option value="" disabled selected>Select</option>
+            <option>5 - Excellent</option>
+            <option>4 - Very good</option>
+            <option>3 - Good</option>
+            <option>2 - Fair</option>
+            <option>1 - Poor</option>
+          </select>
+
+          <label for="r-message">Your review</label>
+          <textarea id="r-message" name="message" class="textarea" required placeholder="Tell us what worked well and what to improve..."></textarea>
+
+          <small id="review-help" class="muted">Submission is stored locally for demo purposes.</small>
+
+          <button class="button primary" type="submit">Submit review</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="muted">© <span id="year"></span> GestuHome Innovations</div>
+      <div>
+        <a href="/">Home</a> ·
+        <a href="/features.html">Features</a> ·
+        <a href="/collaboration.html">Join</a> ·
+        <a href="/investors.html">Investors</a> ·
+        <a href="/contact.html">Contact</a>
+        <a href="/demos.html">Demos</a>
+      </div>
+      <small class="muted">Thank you for sharing your experience.</small>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/chatbot.js" defer></script>
+</body>
+</html>
+
